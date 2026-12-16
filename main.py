@@ -1,15 +1,22 @@
-#!/usr/bin/env python3
-"""Kitchen Candle: An Inspired-by Mahogany Teakwood Recipe."""
-from pathlib import Path
+import os
 
-TEXT = 'One 240 ml candle: soy wax 200 g; fragrance 16 g (8% load) — mahogany 6 g, teakwood 5 g, dark oak 3 g, frosted lavender 2 g; one cotton wick sized for a 70 mm jar, stuck to the base. Warm the jar first so the wax sets without sinkholes.\n1. Melt wax in a jug standing in simmering water to 75°C, never over direct flame.\n2. Cool to 60°C, add fragrance, stir slowly 2 minutes so the lavender lifts the woods instead of vanishing.\n3. Pour at 55°C, centre the wick, leave undisturbed 24 hours.\n4. Cure 10 days before lighting.\nSafety: trim the wick to 5 mm before every burn, burn 4 hours maximum on a heatproof surface, and never leave it unattended.'
+TEXT = """A dark-wood kitchen candle, weighed like a recipe.
 
+For one 200 g candle:
+- Soy wax 176 g
+- Fragrance oil 24 g total: mahogany 8 g, teakwood 7 g, dark oak 5 g, frosted lavender 4 g
+- Cotton wick, sized for a 70-80 mm jar, 1 piece (about 1 g)
+- Heatproof jar, 220 ml
 
-def emit() -> None:
-    out = Path("/output/entry.txt")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(TEXT, encoding="utf-8")
+Steps:
+1. Fix the wick to the jar base, centre it, and warm the jar slightly.
+2. Melt wax in a water bath to 75 C. Remove from heat.
+3. At 65 C stir in fragrance slowly, 2 minutes.
+4. Pour at 58-60 C in one steady stream, wick centred.
+5. Cool 4 hours, trim wick to 5 mm, cure 7 days before first burn.
 
+Burn safety: heatproof surface, max 3 hours, never unattended, away from curtains, children, and pets; stop at 10 mm wax left."""
 
-if __name__ == "__main__":
-    emit()
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(TEXT)

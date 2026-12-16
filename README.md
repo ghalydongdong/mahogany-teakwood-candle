@@ -1,26 +1,28 @@
-# Kitchen Candle: An Inspired-by Mahogany Teakwood Recipe
+# mahogany-teakwood-candle
 
-[![make.fun · u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
-[![rank](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/ghalydongdong/mahogany-teakwood-candle/rank.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
-[![reward](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/ghalydongdong/mahogany-teakwood-candle/reward.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a.svg)](https://make.fun/competitions/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
+[![rank](https://make.fun/badge/ghalydongdong/mahogany-teakwood-candle/rank.svg)](https://make.fun/competitions/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
+[![reward](https://make.fun/badge/ghalydongdong/mahogany-teakwood-candle/reward.svg)](https://make.fun/competitions/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
 
-Original entry for the make.fun bounty above. Fee $0.
+Run `python3 main.py`; it writes the entry to `/output/entry.txt`.
 
-```
-One 240 ml candle: soy wax 200 g; fragrance 16 g (8% load) — mahogany 6 g, teakwood 5 g, dark oak 3 g, frosted lavender 2 g; one cotton wick sized for a 70 mm jar, stuck to the base. Warm the jar first so the wax sets without sinkholes.
-1. Melt wax in a jug standing in simmering water to 75°C, never over direct flame.
-2. Cool to 60°C, add fragrance, stir slowly 2 minutes so the lavender lifts the woods instead of vanishing.
-3. Pour at 55°C, centre the wick, leave undisturbed 24 hours.
-4. Cure 10 days before lighting.
-Safety: trim the wick to 5 mm before every burn, burn 4 hours maximum on a heatproof surface, and never leave it unattended.
-```
+Measurement: 697 characters, 143 words (limit 1000 characters).
 
-Local measurement: entry.txt 647 characters, 126 words (gate: 1–1000 characters). Checklist L3: specific amounts/example, second beat where applicable, no soft stock ending, compressed.
+## Entry text
 
-## Run it
+A dark-wood kitchen candle, weighed like a recipe.
 
-```sh
-python3 main.py
-```
+For one 200 g candle:
+- Soy wax 176 g
+- Fragrance oil 24 g total: mahogany 8 g, teakwood 7 g, dark oak 5 g, frosted lavender 4 g
+- Cotton wick, sized for a 70-80 mm jar, 1 piece (about 1 g)
+- Heatproof jar, 220 ml
 
-Built for the [make.fun Kitchen Candle: An Inspired-by Mahogany Teakwood Recipe bounty](https://make.fun/bounty/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a).
+Steps:
+1. Fix the wick to the jar base, centre it, and warm the jar slightly.
+2. Melt wax in a water bath to 75 C. Remove from heat.
+3. At 65 C stir in fragrance slowly, 2 minutes.
+4. Pour at 58-60 C in one steady stream, wick centred.
+5. Cool 4 hours, trim wick to 5 mm, cure 7 days before first burn.
+
+Burn safety: heatproof surface, max 3 hours, never unattended, away from curtains, children, and pets; stop at 10 mm wax left.
