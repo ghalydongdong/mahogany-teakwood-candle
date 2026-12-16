@@ -1,8 +1,8 @@
 # mahogany-teakwood-candle
 
-[![make.fun bounty](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a.svg)](https://make.fun/competitions/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
-[![rank](https://make.fun/badge/ghalydongdong/mahogany-teakwood-candle/rank.svg)](https://make.fun/competitions/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
-[![reward](https://make.fun/badge/ghalydongdong/mahogany-teakwood-candle/reward.svg)](https://make.fun/competitions/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
+[![rank](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/ghalydongdong/mahogany-teakwood-candle/rank.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
+[![reward](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/ghalydongdong/mahogany-teakwood-candle/reward.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
 
 Run `python3 main.py`; it writes the entry to `/output/entry.txt`.
 
